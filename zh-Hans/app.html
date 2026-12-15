@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Photo Log | 工地照片当场变成 PDF 报告</title>
+<meta name="description" content="拍摄叠加黑板的工地照片，当场做成 PDF 报告。一次买断、无月费、免账号，没有网络也能用。">
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", "Segoe UI", sans-serif; line-height: 1.8; color: #1a1a1a; background: #f6f6f3; margin: 0; }
+  a { color: #1f5fd0; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .topnav { font-size: 0.9rem; padding: 12px 0 0; }
+  .topnav a { margin-right: 16px; color: #fff; }
+  .lang { font-size: 0.85rem; margin: 4px 0 0; }
+  .lang a, .lang b { margin-right: 12px; white-space: nowrap; color: #fff; }
+  .hero { background: linear-gradient(165deg, #3b7bf0 0%, #1f55d6 45%, #0f2f96 100%); color: #fff; padding-bottom: 40px; }
+  .hero-in { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; padding-top: 28px; }
+  .hero-text { flex: 1 1 340px; }
+  .hero-img { flex: 0 1 300px; margin: 0 auto; }
+  .hero-img img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 18px 50px rgba(0, 0, 40, 0.4); display: block; }
+  .appname { display: flex; align-items: center; gap: 14px; }
+  .appname img { width: 72px; height: 72px; border-radius: 16px; }
+  .appname b { font-size: 1.15rem; line-height: 1.4; }
+  h1 { font-size: 2.2rem; line-height: 1.25; margin: 22px 0 10px; }
+  .lead { font-size: 1.08rem; color: #e3ecff; margin: 0 0 22px; }
+  .store { display: inline-block; background: #fff; color: #123a9c; font-weight: 700; font-size: 1.05rem; text-decoration: none; border-radius: 12px; padding: 12px 26px; box-shadow: 0 6px 18px rgba(0, 0, 40, 0.3); }
+  .tags { margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags li { border: 1px solid rgba(255, 255, 255, 0.55); border-radius: 999px; padding: 2px 14px; font-size: 0.9rem; }
+  h2 { font-size: 1.5rem; margin: 56px 0 6px; text-align: center; }
+  .h2sub { text-align: center; color: #555; margin: 0 0 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 14px; padding: 16px; }
+  .card img { width: 100%; height: auto; border-radius: 10px; display: block; }
+  .card h3 { font-size: 1.1rem; margin: 14px 0 4px; }
+  .card p { margin: 0; color: #333; font-size: 0.97rem; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .plan { background: #fff; border: 1px solid #ddd; border-radius: 14px; padding: 18px 20px; }
+  .plan.pro { border: 2px solid #1f5fd0; }
+  .plan h3 { margin: 0 0 6px; font-size: 1.15rem; }
+  .plan ul { margin: 6px 0 0; padding-left: 1.3em; }
+  .plan li { margin: 3px 0; }
+  .safe { background: #fff; border: 1px solid #ddd; border-radius: 14px; padding: 18px 20px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+  .safe ul { flex: 1 1 320px; margin: 0; padding-left: 1.3em; }
+  .safe img { flex: 0 1 220px; width: 220px; max-width: 100%; height: auto; border-radius: 10px; border: 1px solid #ddd; margin: 0 auto; }
+  .note { background: #fff8e1; border: 1px solid #e6cf7a; border-radius: 10px; padding: 12px 16px; margin: 28px 0 0; font-size: 0.94rem; }
+  .cta { text-align: center; margin: 48px 0 0; }
+  .cta .store { background: #1f5fd0; color: #fff; }
+  footer { text-align: center; font-size: 0.9rem; color: #555; padding: 40px 0 56px; }
+  footer a { margin: 0 10px; }
+  @media (max-width: 560px) { h1 { font-size: 1.7rem; } }
+</style>
+</head>
+<body>
+<div class="hero">
+<div class="wrap">
+<div class="topnav"><a href="app.html">App 介绍</a><a href="index.html">支持</a><a href="privacy.html">隐私政策</a></div>
+<p class="lang"><a href="../app.html">日本語</a><a href="../en/app.html">English</a><a href="../ko/app.html">한국어</a><a href="../de/app.html">Deutsch</a><a href="../fr/app.html">Français</a><a href="../es/app.html">Español</a><a href="../zh-Hant/app.html">繁體中文</a><b>简体中文</b><a href="../pt-BR/app.html">Português</a><a href="../vi/app.html">Tiếng Việt</a></p>
+<div class="hero-in">
+<div class="hero-text">
+<div class="appname"><img src="../img/icon.png" alt="App 图标"><b>Site Photo Log</b></div>
+<h1>工地照片，当场变成 PDF 报告。</h1>
+<p class="lead">拍摄、挑选、制作报告，一部 iPhone 在离开现场前就能完成。为工程而设计，也适合装修、检查、维护与勘查的记录。</p>
+<a class="store" href="https://apps.apple.com/app/id6837197071">在 App Store 查看</a>
+<ul class="tags"><li>一次买断</li><li>无月费</li><li>免账号</li><li>没有网络也能用</li></ul>
+</div>
+<div class="hero-img"><img src="../img/promo-en-02-report-cover.jpg" alt="现场就能做 PDF 报告" width="480" height="1041"><p style="font-size:12px;opacity:.8;margin:6px 0 0">示例：英文版制作的相册</p></div>
+</div>
+</div>
+</div>
+
+<div class="wrap">
+
+<h2>功能介绍</h2>
+<p class="h2sub">从第一张照片到完成的报告，一个 App 搞定。</p>
+<div class="grid">
+<div class="card"><h3>叠加黑板直接拍摄</h3><p>可以在照片上叠加一块小黑板，写着工程名称、日期与备注。几个月后再看，仍然知道这张照片拍的是什么。也可以一并记录指南针方位。</p></div>
+<div class="card"><img src="../img/promo-en-02-report-cover.jpg" alt="现场就能做 PDF 报告" loading="lazy" width="480" height="1041"><p style="font-size:12px;opacity:.8;margin:6px 0 0">示例：英文版制作的相册</p><h3>现场就能做 PDF 报告</h3><p>点一下就能做出带封面的报告，可直接发送或打印。纸张可选 A4 或 Letter，每页一到三张照片。</p></div>
+<div class="card"><h3>拍摄清单提醒漏拍</h3><p>先列出需要拍的照片（施工前、施工中、完工），App 会提醒哪些项目还没达到预定张数。</p></div>
+<div class="card"><h3>选好项目再拍摄</h3><p>在拍摄界面选好清单项目，照片就会归到该项目。拍完后，向右滑保留，向左滑略过。</p></div>
+</div>
+
+<h2>免费版与 Pro 版</h2>
+<p class="h2sub">免费版就能从拍摄做到 PDF 报告。</p>
+<div class="two">
+<div class="plan">
+<h3>免费版</h3>
+<p style="margin:6px 0 0">拍摄、黑板、拍摄清单、方位指引、筛选、相册 PDF、打印与备份，免费版都可以直接使用。</p>
+<ul>
+<li>没有任何工程时才能新建工程</li>
+</ul>
+</div>
+<div class="plan pro">
+<h3>Pro 版（一次买断，无月费）</h3>
+<ul>
+<li>工程数量不限</li>
+<li>更改、添加黑板项目</li>
+<li>在封面加入公司名称与标志</li>
+<li>在照片上标注（箭头、圆圈、文字）与局部放大图</li>
+<li>保存常用句</li>
+<li>导出为 Excel、Word</li>
+<li>保存工程模板</li>
+<li>自定义封面标题、更改封面项目、签章栏</li>
+<li>填空式说明（只需输入数值或选择）</li>
+<li>读取设置表（用 Excel、CSV 一次登记）</li>
+</ul>
+<p class="h2sub" style="text-align:left;margin:10px 0 0">只需付款一次。价格请在 App Store 确认。</p>
+</div>
+</div>
+
+<h2>照片的处理方式</h2>
+<p class="h2sub">工地照片是客户的重要信息。</p>
+<div class="safe">
+<ul>
+<li>这个 App 不会把照片或工程信息发送给开发者或第三方。只有在确认 Pro 版的价格与购买状态，以及购买或恢复 Pro 版时（Apple 的 App Store）才会联网。</li>
+<li>这个 App 没有专用的服务器。开发者也无法看到用户的照片或工程信息。</li>
+<li>不需要注册账号，因此不会收集电子邮件地址或密码。</li>
+<li>没有广告，也没有使用状况的追踪机制。</li>
+<li>分享、打印或备份时，照片会交给用户所选的对象。打开“照片”App 的副本并允许添加到“照片”后，每次拍摄也会保存到“照片”（之后是否同步到 iCloud，取决于 iPhone 的设置）。存储空间不足等情况下，可能无法留存副本。</li>
+</ul>
+</div>
+<p style="text-align:center;margin-top:10px"><a href="privacy.html">阅读隐私政策</a></p>
+
+<div class="note"><b>请注意</b>&nbsp; 本 App 的黑板只是合成到照片上的简单图像，没有篡改检测功能，也未取得任何官方标准的认证。删除 App 时，里面的照片也会一并删除，请务必备份（iCloud 备份、存到“照片”App 的副本，或各工程的备份）。删除前，请确认要保留的照片确实在“照片”中；找不到的照片所在的工程，请先导出该工程的备份。还请打开“设置”中的“确认等待保存的照片”：等待保存的照片不会包含在工程备份中，要保留的照片请先导入工程再备份，或逐张导出。请在保存位置确认照片后，再删除 App。</div>
+
+<div class="cta"><a class="store" href="https://apps.apple.com/app/id6837197071">在 App Store 查看</a></div>
+
+</div>
+
+<footer>
+<div><a href="index.html">支持</a><a href="privacy.html">隐私政策</a></div>
+<p>联系我们: <a href="mailto:blue_pitohui@yahoo.co.jp">blue_pitohui@yahoo.co.jp</a></p>
+<p>iPhone 与 App Store 是 Apple Inc. 的商标。</p>
+</footer>
+</body>
+</html>
